@@ -47,8 +47,8 @@ h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;margin-bottom:28px}
 .card h3{font-size:17px;margin-bottom:6px}
 .card h3:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:middle;position:relative;top:-2px}
 .card p{color:var(--muted);font-size:15.5px}
-.shots{display:flex;gap:18px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
-.shots img{flex:0 0 auto;width:230px;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start}
+.shots{display:flex;justify-content:safe center;gap:18px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
+.shots img{flex:0 0 auto;width:220px;height:auto;aspect-ratio:560/1217;object-fit:cover;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start}
 ol.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
 ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;counter-increment:s;color:var(--muted)}
 ol.steps li:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;margin-bottom:12px}
